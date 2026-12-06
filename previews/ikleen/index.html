@@ -3,7 +3,7 @@
 <title>iKleen - concept preview</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,600&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
 <style>
-:root{--a:#1E88E5;--fg:#f4f1ec;--mute:#8a8780}*{box-sizing:border-box;margin:0;padding:0}
+:root{--a:#0EA5E9;--fg:#f4f1ec;--mute:#8a8780}*{box-sizing:border-box;margin:0;padding:0}
 html{background:#000}body{background:#000;color:var(--fg);font:300 17px/1.65 Inter,system-ui,sans-serif;overflow-x:hidden;cursor:none}
 a{color:inherit;text-decoration:none;cursor:none}
 .note{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);z-index:50;background:#000c;backdrop-filter:blur(8px);border:1px solid #fff2;color:#aaa;font-size:12px;padding:6px 14px;border-radius:99px;white-space:nowrap}
@@ -47,12 +47,12 @@ footer{display:flex;justify-content:space-between;padding:30px 6vw 70px;color:va
 <div class="note">Concept preview by Shadowville Studio for iKleen · not their official site · illustrative images</div>
 <nav><b>iKleen</b><div><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
 <header class="hero"><canvas id="gl"></canvas><div class="hero-in">
-<div class="kicker">car wash (mobile) · Thomas Estate, Lekki Phase 1</div><h1 id="h1">Your car, cleaned where it&#x27;s parked</h1>
-<p class="tag reveal">A mobile car wash in Thomas Estate, Lekki Phase 1</p><a class="btn reveal" href="#contact">Email info@ikleenng.com to book a wash <i>&rarr;</i></a></div></header>
+<div class="kicker">car wash (mobile) · Thomas Estate, Lekki Phase 1</div><h1 id="h1">A clean car, without leaving home</h1>
+<p class="tag reveal">Mobile car wash in Thomas Estate, Lekki Phase 1</p><a class="btn reveal" href="#contact">Book a wash: info@ikleenng.com <i>&rarr;</i></a></div></header>
 <div class="marquee"><div>Mobile Car Wash · Exterior Clean · Interior Care <em>&#10022;</em> Mobile Car Wash · Exterior Clean · Interior Care <em>&#10022;</em> Mobile Car Wash · Exterior Clean · Interior Care <em>&#10022;</em> Mobile Car Wash · Exterior Clean · Interior Care <em>&#10022;</em> Mobile Car Wash · Exterior Clean · Interior Care <em>&#10022;</em> Mobile Car Wash · Exterior Clean · Interior Care <em>&#10022;</em> </div></div>
-<section id="services"><h2 class="reveal">What we offer</h2><div class="row reveal"><span class="num">01</span><h3>Mobile Car Wash</h3><p>We come to your car, at home or at work, and wash it there.</p></div><div class="row reveal"><span class="num">02</span><h3>Exterior Clean</h3><p>Dirt and dust washed off the body, windows and wheels.</p></div><div class="row reveal"><span class="num">03</span><h3>Interior Care</h3><p>A tidier, fresher cabin for your daily drive.</p></div></section>
-<section id="about" class="about"><div><div class="kicker">About</div><p class="reveal">iKleen is a mobile car wash based in Thomas Estate, Lekki Phase 1. You don&#x27;t drive to a wash and wait in a queue. We bring the car wash to you, so your car gets cleaned while you get on with your day.</p></div></section>
-<section id="contact" class="contact"><h2 class="reveal">Email info@ikleenng.com to book a wash</h2><div class="where">Thomas Estate, Lekki Phase 1</div><a class="btn" href="#">Get in touch <i>&rarr;</i></a></section>
+<section id="services"><h2 class="reveal">What we offer</h2><div class="row reveal"><span class="num">01</span><h3>Mobile Car Wash</h3><p>We come to your home or office in Thomas Estate and Lekki Phase 1, so you don&#x27;t have to drive anywhere.</p></div><div class="row reveal"><span class="num">02</span><h3>Exterior Clean</h3><p>Careful washing that brings back your car&#x27;s shine.</p></div><div class="row reveal"><span class="num">03</span><h3>Interior Care</h3><p>Cabin cleaning so the inside feels as fresh as the outside.</p></div></section>
+<section id="about" class="about"><div><div class="kicker">About</div><p class="reveal">iKleen is a mobile car wash serving Thomas Estate, Lekki Phase 1. You don&#x27;t have to queue at a wash bay because we come to you. Your car gets cleaned where it&#x27;s parked, and you can get on with your day.</p></div></section>
+<section id="contact" class="contact"><h2 class="reveal">Book a wash: info@ikleenng.com</h2><div class="where">Thomas Estate, Lekki Phase 1</div><a class="btn" href="#">Get in touch <i>&rarr;</i></a></section>
 <footer><span>&copy; 2026 iKleen</span><span>Concept by Shadowville Studio</span></footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
@@ -76,7 +76,7 @@ g.attachShader(pr,sh(g.VERTEX_SHADER,vs));g.attachShader(pr,sh(g.FRAGMENT_SHADER
 g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),g.STATIC_DRAW);
 const l=g.getAttribLocation(pr,'p');g.enableVertexAttribArray(l);g.vertexAttribPointer(l,2,g.FLOAT,false,0,0);
 const U=k=>g.getUniformLocation(pr,k);let mx=.7,my=.6;addEventListener('mousemove',e=>{mx=e.clientX/innerWidth;my=1-e.clientY/innerHeight});
-g.uniform3f(U('a'),0.118,0.533,0.898);
+g.uniform3f(U('a'),0.055,0.647,0.914);
 const fit=()=>{const d=Math.min(devicePixelRatio||1,2);c.width=c.clientWidth*d;c.height=c.clientHeight*d;g.viewport(0,0,c.width,c.height)};fit();addEventListener('resize',fit);
 (function f(s){g.uniform1f(U('t'),s/1000);g.uniform2f(U('r'),c.width,c.height);g.uniform2f(U('m'),mx,my);g.drawArrays(g.TRIANGLE_STRIP,0,4);requestAnimationFrame(f)})(0);})();
 const cur=document.getElementById('cur');addEventListener('mousemove',e=>gsap.to(cur,{x:e.clientX,y:e.clientY,duration:.25}));
